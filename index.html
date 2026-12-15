@@ -52,10 +52,18 @@ h2{font:600 34px 'Cormorant Garamond',serif;margin:6px 0 14px}
 .foot{padding-bottom:56px}.foot svg{width:200px}
 #hero{justify-content:flex-end;padding-bottom:90px;--ink:#fff;--ac:#f6dc85;--mut:rgba(255,255,255,.88);color:#fff;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.6) 80%,rgba(0,0,0,.92) 100%),url(fotos/capa.jpg) 46% 48%/cover no-repeat}
 #hero .nm{text-shadow:0 2px 18px rgba(0,0,0,.45)}#hero .nm,#hero .amp{display:inline-block;vertical-align:baseline;margin:6px 0}#hero .nm{font-size:clamp(46px,14vw,68px)}#hero .amp{font-size:36px;margin:0 10px}#hero .ln{margin:20px auto}
-.fbg{position:relative;color:#fff;--ink:#fff;--ac:#f6dc85;--mut:rgba(255,255,255,.85);--card:rgba(255,255,255,.1);--ln:rgba(255,255,255,.28);padding-bottom:140px;background:linear-gradient(rgba(0,0,0,.92) 0,rgba(0,0,0,.55) 22%,rgba(0,0,0,.6) 100%),url(fotos/pedido.jpg) 40% center/cover no-repeat}
+.fbg{position:relative;color:#fff;--ink:#fff;--ac:#f6dc85;--mut:rgba(255,255,255,.85);--card:rgba(255,255,255,.1);--ln:rgba(255,255,255,.28);padding-bottom:clamp(150px,18vw,210px);background:linear-gradient(rgba(0,0,0,.92) 0,rgba(0,0,0,.55) 22%,rgba(0,0,0,.6) 100%),url(fotos/pedido.jpg) 40% center/cover no-repeat}
 .fbg::before{content:'';position:absolute;left:0;right:0;top:-70px;height:140px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask:linear-gradient(transparent,#000 45%,#000 55%,transparent);mask:linear-gradient(transparent,#000 45%,#000 55%,transparent);pointer-events:none;z-index:1}
-.arco{position:relative;z-index:2;margin-top:clamp(-70px,-9vw,-34px);background:var(--bg);border-radius:50% 50% 0 0/clamp(34px,9vw,70px) clamp(34px,9vw,70px) 0 0;box-shadow:0 -1px 0 color-mix(in srgb,var(--ac) 55%,transparent),0 -18px 40px rgba(0,0,0,.25)}
-.arco::before{content:'✦';position:absolute;left:50%;top:-12px;transform:translateX(-50%);color:var(--ac);font-size:22px;line-height:1}
+.aq{position:relative;z-index:2;margin-top:clamp(-70px,-9vw,-34px);background:var(--bg) url(fotos/aquarela.jpg) center top/100% auto repeat;border-radius:50% 50% 0 0/clamp(34px,9vw,70px) clamp(34px,9vw,70px) 0 0;box-shadow:0 -1px 0 color-mix(in srgb,var(--ac) 55%,transparent),0 -18px 40px rgba(0,0,0,.25)}
+@media(min-width:900px){.aq{background-size:900px auto}}
+.arco{position:relative;padding-top:clamp(96px,12vw,130px)}
+.aq::before{content:'✦';position:absolute;left:50%;top:-12px;transform:translateX(-50%);color:var(--ac);font-size:22px;line-height:1}
+.gal .ph{border-radius:14px;overflow:hidden;animation:flu 6s ease-in-out var(--fd,0s) infinite;box-shadow:0 10px 28px rgba(90,70,10,.18)}
+.gal .ph img{border-radius:0;display:block;animation:var(--k,kb1) 12s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb1{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-3%,-2%)}}
+@keyframes kb2{from{transform:scale(1.14) translate(3%,-2%)}to{transform:scale(1.02) translate(0,1%)}}
+@keyframes flu{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.gal .ph,.gal .ph img{animation:none}}
 </style>
 </head>
 <body>
@@ -88,6 +96,7 @@ h2{font:600 34px 'Cormorant Garamond',serif;margin:6px 0 14px}
     <div class="sm rv">Faltam</div>
     <div class="cd rv" id="cd"></div>
   </section>
+  <div class="aq">
   <section class="arco">
     <div class="card rv">
       <div class="sm">Cerimônia e recepção</div>
@@ -114,6 +123,7 @@ h2{font:600 34px 'Cormorant Garamond',serif;margin:6px 0 14px}
     <div id="flogo" class="rv"></div>
     <p class="sm rv" style="margin-top:14px;font-size:10px">Convite digital animado por Arlis</p>
   </section>
+  </div>
 </div>
 
 <script>
@@ -160,7 +170,7 @@ $('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text=
 if(!C.agenda)$('cal').style.display='none';
 if(C.presentes==='pendente'){$('gift').removeAttribute('href');$('gift').textContent='Lista de presentes · pendente';$('gift').style.cssText='display:inline-block;margin-left:8px;opacity:.55'}else if(C.presentes){$('gift').href=C.presentes;$('gift').style.display='inline-block'}
 $('hist').textContent=C.historia||'Um pouco da nossa história: pendente';
-if(C.fotos&&C.fotos.length){$('sfot').hidden=false;$('sfot').querySelector('h2').textContent=C.noiva+' & '+C.noivo;$('gal').innerHTML=C.fotos.map((u,i)=>`<img src="${u}" alt="Foto ${i+1} do casal" loading="lazy">`).join('')}
+if(C.fotos&&C.fotos.length){$('sfot').hidden=false;$('sfot').querySelector('h2').textContent=C.noiva+' & '+C.noivo;$('gal').innerHTML=C.fotos.map((u,i)=>`<div class="ph" style="--k:${i%2?'kb2':'kb1'};--fd:${-i*1.7}s"><img src="${u}" alt="Foto ${i+1} do casal" loading="lazy"></div>`).join('')}
 if(C.programacao.length){$('sprog').hidden=false;$('prog').innerHTML=C.programacao.map(a=>`<div><b>${a[0]}</b><span>${a[1]}</span></div>`).join('')}
 let au=null,gn=null;if(C.musica){au=new Audio(C.musica);au.loop=true;au.preload='auto';const w=document.createElement('div');w.id='mus';w.innerHTML='<button id="mb" aria-label="Pausar música">❚❚</button><input id="mv" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume da música">';document.body.appendChild(w);
 const mb=w.querySelector('#mb'),mv=w.querySelector('#mv'),ui=()=>{mb.textContent=au.paused?'♪':'❚❚';mb.setAttribute('aria-label',au.paused?'Tocar música':'Pausar música')};
