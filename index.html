@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Ester &amp; Vitor · 28.08.2027</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#faf7f4;--ink:#141414;--ac:#7a1530;--mut:#6b6b6b;--card:#fff;--ln:rgba(20,20,20,.15);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0e0e;--ink:#f5f5f5;--ac:#c23a58;--mut:#aaa;--card:#181818;--ln:rgba(255,255,255,.18)}}
@@ -33,14 +33,14 @@ h2{font:600 34px 'Cormorant Garamond',serif;margin:6px 0 14px}
 .btn.o{background:none;border:1px solid var(--ink);color:var(--ink)}
 .sp{position:absolute;width:16px;height:16px;opacity:0;animation:tw var(--t,4s) ease-in-out var(--dl,0s) infinite}
 @keyframes tw{0%,100%{opacity:0;transform:translateY(0) scale(.4)}50%{opacity:.9;transform:translateY(-18px) scale(1) rotate(45deg)}}
-#cur{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:radial-gradient(ellipse at center,rgba(255,252,240,.35),rgba(120,95,20,.18)),#f7ecc4 url(fotos/aquarela.jpg) center/cover;transition:opacity .8s ease 1.9s,visibility 0s 2.7s}
+#cur{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:radial-gradient(ellipse at center,rgba(255,253,245,.3),rgba(150,120,30,.10)),#fbf5e3 url(fotos/aquarela.jpg) center/cover;transition:opacity .8s ease 1.9s,visibility 0s 2.7s}
 #cur.open{opacity:0;visibility:hidden}
 #cur .sm{color:#5c4c16;transition:opacity .5s}#cur.open .sm{opacity:0}
 .env{position:relative;width:min(86vw,400px);aspect-ratio:1.45;perspective:1000px;filter:drop-shadow(0 18px 28px rgba(90,65,10,.28))}
 .env>*{position:absolute;inset:0}
 .e-back{background:linear-gradient(#efe0ae,#e6d08c);border-radius:6px}
 .e-card{inset:7% 6% 10%;background:#fffdf5;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;box-shadow:0 2px 10px rgba(0,0,0,.08);transition:transform 1s cubic-bezier(.3,.7,.2,1) .75s;z-index:2}
-.e-card b{font:600 clamp(24px,7vw,34px)/1.1 'Cormorant Garamond',serif;color:#2a2a2a}.e-card b i{color:#b8902a;font-weight:500}
+.e-card b{color:#2a2a2a}.e-card b i{color:#b8902a;font-weight:500}
 .e-card span{font:500 10px 'Montserrat',sans-serif;letter-spacing:.3em;color:#8a7430}
 #cur.open .e-card{transform:translateY(-58%)}
 .e-front{z-index:3;filter:drop-shadow(0 -2px 3px rgba(110,80,10,.2))}
@@ -81,20 +81,54 @@ h2{font:600 34px 'Cormorant Garamond',serif;margin:6px 0 14px}
 @keyframes kb2{from{transform:scale(1.14) translate(3%,-2%)}to{transform:scale(1.02) translate(0,1%)}}
 @keyframes flu{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion:reduce){.gal .ph,.gal .ph img{animation:none}}
+
+/* estilo da cliente: nomes em caligrafia e flores em traço amarelo */
+.e-card b{font:400 clamp(40px,11vw,54px)/1 'Mrs Saint Delafield',cursive!important;color:#262626}.e-card b i{font-style:normal;color:#c79a2a}
+.fl{position:absolute;width:clamp(150px,36vw,300px);color:#d9b13a;opacity:.9;pointer-events:none;z-index:0}.fl svg{width:100%;display:block}
+.fl-tl{top:-12px;left:-24px}.fl-tr{top:-12px;right:-24px;transform:scaleX(-1)}.fl-bl{bottom:-12px;left:-24px;transform:scaleY(-1)}.fl-br{bottom:-12px;right:-24px;transform:scale(-1,-1)}
+.aq>.fl-tl,.aq>.fl-tr{top:34px}.aq>section{position:relative;z-index:1}
+#cur .fl{transition:opacity .6s}#cur.open .fl{opacity:0}
+.e-card{overflow:hidden}.e-card .fl{width:34%;opacity:.75}.e-card>b,.e-card>span{position:relative;z-index:1}
+.trs{padding-top:8px}.trs h2{margin:6px 0 0}
+.tr-i{position:relative;margin:0 auto 12px;max-width:330px;padding-left:22px;text-align:left;font-size:15px;line-height:1.55;color:var(--mut)}.tr-i::before{content:'✦';position:absolute;left:0;top:1px;color:var(--ac);font-size:12px}
+.tr-ev{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;align-items:center;margin-top:20px;padding-top:16px;border-top:1px solid var(--ln);font-size:14px}.tr-ev .sm{width:100%;text-align:center}.tr-ev span{display:inline-flex;align-items:center;gap:8px}.tr-ev i{width:22px;height:22px;border-radius:50%;border:1px solid #bdb5a0;display:inline-block}
+
+
+
+/* abertura: abre pelas laterais, partindo no meio */
+#cur{background:transparent;perspective:1400px;display:block;transition:visibility 0s 2.3s}
+#cur.open{opacity:1;visibility:hidden}
+.dr{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform 1.7s cubic-bezier(.45,.05,.3,1) .35s}
+.dl{left:0;transform-origin:0 50%;box-shadow:inset -1px 0 0 rgba(160,120,30,.35)}.dd{right:0;transform-origin:100% 50%;box-shadow:inset 1px 0 0 rgba(160,120,30,.35)}
+.dc{position:absolute;top:0;bottom:0;width:200%;background:#fbf5e3 url(fotos/aquarela.jpg) center/cover}.dl .dc{left:0}.dd .dc{right:0}
+.dr::after{content:'';position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease .4s;pointer-events:none}
+.dl::after{background:linear-gradient(90deg,transparent 30%,rgba(80,60,10,.4))}.dd::after{background:linear-gradient(270deg,transparent 30%,rgba(80,60,10,.4))}
+#cur.open .dl{transform:rotateY(-105deg)}#cur.open .dd{transform:rotateY(105deg)}#cur.open .dr::after{opacity:1}
+.pg-top{position:absolute;left:0;right:0;top:16%;text-align:center}
+.pg-nm{position:absolute;left:0;right:0;top:22%;text-align:center;font:400 clamp(64px,19vw,104px)/1 'Mrs Saint Delafield',cursive;color:#262626}.pg-nm i{font-style:normal;color:#c79a2a}
+.pg-dt{position:absolute;left:0;right:0;top:calc(22% + clamp(72px,21vw,116px));text-align:center;letter-spacing:.35em}
+.pg-hint{position:absolute;left:0;right:0;top:calc(58% + clamp(62px,16vw,80px));text-align:center}
+#cur .c-seal{position:absolute;left:50%;top:58%;width:clamp(96px,26vw,128px);height:clamp(96px,26vw,128px);transform:translate(-50%,-50%);animation:sb 2.6s ease-in-out infinite;opacity:1}
+#cur .c-seal svg{width:100%;height:100%;display:block;filter:drop-shadow(0 3px 4px rgba(80,55,5,.4))}
+#cur.open .c-seal{animation:none;opacity:1;transform:translate(-50%,-50%)}
+.seal-hit{position:absolute;left:50%;top:58%;width:clamp(110px,30vw,150px);height:clamp(110px,30vw,150px);transform:translate(-50%,-50%);border-radius:50%;border:0;background:transparent;cursor:pointer;z-index:5}
+.seal-hit:focus-visible{outline:2px solid #8a6a12;outline-offset:4px}
+#cur.open .sm,#cur.open .fl,#cur.open .pg-nm,#cur.open .cby{opacity:1}
 </style>
 </head>
 <body>
 <div id="cur">
-  <div class="sm">Você está convidado</div>
-  <div class="env">
-    <div class="e-back"></div>
-    <div class="e-card"><b id="cn"></b><span id="cd2"></span></div>
-    <div class="e-front"><div></div></div>
-    <div class="e-flap"><div></div></div>
-    <button class="seal" id="op" aria-label="Abrir convite"><span id="sealstar"></span></button>
-  </div>
-  <div class="sm">Toque no selo para abrir</div>
-  <div class="cby"><div id="clogo"></div><p class="sm">Convite digital animado por Arlis</p></div>
+  <div class="dr dl"><div class="dc" id="dcl">
+    <div class="fl fl-tr" data-flor></div><div class="fl fl-bl" data-flor></div>
+    <div class="sm pg-top">Você está convidado</div>
+    <div class="pg-nm" id="cn"></div>
+    <div class="sm pg-dt" id="cd2"></div>
+    <span class="seal c-seal" id="sealstar"></span>
+    <div class="sm pg-hint">Toque no selo para abrir</div>
+    <div class="cby"><div id="clogo"></div><p class="sm">Convite digital animado por Arlis</p></div>
+  </div></div>
+  <div class="dr dd"><div class="dc" id="dcr"></div></div>
+  <button class="seal-hit" id="op" aria-label="Abrir convite"></button>
 </div>
 
 <div class="inv">
@@ -117,6 +151,7 @@ h2{font:600 34px 'Cormorant Garamond',serif;margin:6px 0 14px}
     <div class="cd rv" id="cd"></div>
   </section>
   <div class="aq">
+  <div class="fl fl-tl" data-flor></div><div class="fl fl-tr" data-flor></div><div class="fl fl-bl" data-flor></div><div class="fl fl-br" data-flor></div>
   <section class="arco">
     <div class="card rv">
       <div class="sm">Cerimônia e recepção</div>
@@ -128,7 +163,14 @@ h2{font:600 34px 'Cormorant Garamond',serif;margin:6px 0 14px}
       <a class="btn o" id="cal" target="_blank" rel="noopener" style="margin-left:8px">Salvar na agenda</a>
       <a class="btn o" id="gift" target="_blank" rel="noopener" style="display:none;margin-left:8px">Lista de presentes</a>
     </div>
-    <p class="sm rv" id="trj" style="margin-top:30px"></p>
+  </section>
+  <section class="trs">
+    <div class="card rv">
+      <div class="sm">Traje</div>
+      <h2 id="trj"></h2>
+      <div class="ln" style="margin:14px auto 18px"></div>
+      <div id="trjo"></div>
+    </div>
   </section>
   <section id="sfot" hidden><div class="sm rv">Nossa história</div><h2 class="rv">Ester &amp; Vitor</h2><p class="msg rv" id="hist" style="font-size:21px;margin:0 0 6px"></p><div class="gal" id="gal"></div></section>
   <section id="sprog" hidden><div class="sm rv">Programação</div><h2 class="rv">Como vai ser</h2><div class="tl rv" id="prog"></div></section>
@@ -152,13 +194,16 @@ const C={
   noiva:'Ester', noivo:'Vitor',
   dataISO:'2027-08-28T15:30:00', hora:'às 15h30',
   local:'Espaço Kaluh', endereco:'R. Antônio Anastácio, 127 – Residencial Lagoa, Betim – MG, 32606-316',
-  mensagem:'',
-  traje:'Traje: pendente', prazo:'(data pendente)', whatsapp:'',
-  versiculo:'Assim não são mais dois, mas uma só carne. Portanto, o que Deus ajuntou não separe o homem.', referencia:'Mateus 19:6',
+  mensagem:'Pela graça de Deus, chegou o dia de unirmos nossas vidas e começarmos a construir o nosso lar. Será uma alegria ter você ao nosso lado nesse momento tão especial.',
+  traje:'Leve e confortável',
+  trajeEvitar:true,
+  trajeObs:['Mulheres: evitem salto fino e prefiram salto plataforma, pois a festa é no gramado.','Pedimos a todos que evitem roupas nas cores branca e amarela.'],
+  prazo:'(data pendente)', whatsapp:'',
+  versiculo:'Pois toda casa é edificada por alguém, mas aquele que edificou todas as coisas é Deus.', referencia:'Hebreus 3:4',
   agenda:true,
-  fundo:'#FAF0C8',
+  fundo:'#FBF5E3',
   presentes:'pendente',
-  programacao:[['—','Programação pendente']],
+  programacao:[],
   historia:'',   // um pouco da história do casal (vazio = aparece "pendente")
   fotos:['fotos/foto1.jpg','fotos/foto2.jpg'],
   musica:'musica.mp3', musicaNome:'Eu e Minha Casa · Julliany Souza & Léo Brandão'
@@ -167,13 +212,23 @@ const C={
 const $=id=>document.getElementById(id);
 const star=(cx,cy,r,a,b)=>{const k=r*.1;return `<path d="M${cx},${cy-r} Q${cx-k},${cy-k} ${cx-r},${cy} Q${cx-k},${cy+k} ${cx},${cy+r}Z" fill="${a}"/><path d="M${cx},${cy-r} Q${cx+k},${cy-k} ${cx+r},${cy} Q${cx+k},${cy+k} ${cx},${cy+r}Z" fill="${b}"/>`};
 const logo=(ink,ac)=>`<svg viewBox="0 0 400 170" role="img" aria-label="Arlis">${star(200,36,30,ink,ac)}<text x="209" y="108" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="600" font-size="38" letter-spacing="14" fill="${ink}">ARLIS</text><line x1="150" y1="124" x2="250" y2="124" stroke="${ink}" stroke-width="1.2"/><text x="200" y="150" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="600" font-size="11" letter-spacing="4.5" fill="${ink}">DESIGN • ART • CREATIVITY</text></svg>`;
+// line-art bouquet (original drawing), stroke color via currentColor
+const P=(a,L,w)=>`<g transform="rotate(${a})"><path d="M0,0 C${-w},${-L*.28} ${-w*.95},${-L*.82} 0,${-L} C${w*.95},${-L*.82} ${w},${-L*.28} 0,0Z"/><path d="M0,${-L*.18} Q${w*.18},${-L*.5} ${-w*.05},${-L*.82}" stroke-width=".7"/></g>`;
+const FL=(x,y,s,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${[[-150,46,17],[150,46,17],[180,40,15],[-115,52,19],[115,52,19],[-62,58,21],[62,58,21],[-22,62,22],[22,62,22],[0,56,18]].map(p=>P(...p)).join('')}<circle r="5"/><circle r="9" stroke-dasharray="1.5 2.6"/>${Array.from({length:9},(_,i)=>`<path d="M0,0 L${(Math.cos(i*.7-2)*13).toFixed(1)},${(Math.sin(i*.7-2)*13).toFixed(1)}" stroke-width=".6"/>`).join('')}</g>`;
+const LF=(x,y,s,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><path d="M0,0 C14,-18 16,-52 0,-78 C-16,-52 -14,-18 0,0Z"/><path d="M0,-4 L0,-70" stroke-width=".7"/>${[18,32,46,58].map(v=>`<path d="M0,${-v} L7,${-v-9} M0,${-v} L-7,${-v-9}" stroke-width=".55"/>`).join('')}</g>`;
+const BUD=(x,y,s,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><path d="M0,0 C-10,-14 -9,-34 0,-44 C9,-34 10,-14 0,0Z"/><path d="M0,0 C-14,-8 -16,-24 -8,-34 M0,0 C14,-8 16,-24 8,-34" stroke-width=".8"/><path d="M0,0 Q2,14 -4,30"/></g>`;
+const bouquet=()=>`<svg viewBox="0 0 320 320" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M70,70 C120,120 150,170 170,250 M70,70 C140,90 200,100 260,150 M190,60 C200,120 230,170 290,200"/>
+${LF(140,150,1,-40)}${LF(185,205,.9,-150)}${LF(230,128,.85,-115)}${LF(120,100,.75,25)}${LF(255,175,.7,-60)}${LF(160,240,.75,-10)}
+${FL(70,70,1.05,-30)}${FL(200,72,.6,20)}${BUD(285,200,.9,120)}${BUD(172,255,.85,170)}${BUD(262,150,.7,60)}</svg>`;
+document.querySelectorAll('[data-flor]').forEach(e=>e.innerHTML=bouquet());
 {const blob=Array.from({length:28},(_,i)=>{const t=i/28*Math.PI*2,r=46+(i%3?1.6:-2.2)+Math.sin(i*1.7)*1.4;return `${(50+r*Math.cos(t)).toFixed(1)},${(50+r*Math.sin(t)).toFixed(1)}`}).join(' ');
 $('sealstar').innerHTML=`<svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="wx" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#f3d36b"/><stop offset=".55" stop-color="#d6a52c"/><stop offset="1" stop-color="#a97a12"/></radialGradient></defs><polygon points="${blob}" fill="url(#wx)"/><circle cx="50" cy="50" r="34" fill="none" stroke="#8f6610" stroke-opacity=".55" stroke-width="1.6"/><circle cx="50" cy="50" r="30.5" fill="none" stroke="#fff3c4" stroke-opacity=".45" stroke-width=".8"/><text x="50" y="59" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="25" fill="#7d5a0c" fill-opacity=".9" stroke="#fde9a6" stroke-opacity=".35" stroke-width=".5">${C.noiva[0]}<tspan font-style="italic" font-weight="500" font-size="17" dx="2" dy="-2">&amp;</tspan><tspan dx="2" dy="2">${C.noivo[0]}</tspan></text></svg>`}
 $('clogo').innerHTML=logo('#1f1f1f','#b8902a');
 $('flogo').innerHTML=logo('var(--ink)','var(--ac)');
 const d=new Date(C.dataISO),p=n=>String(n).padStart(2,'0');
 const cap=s=>s[0].toUpperCase()+s.slice(1);
-$('cn').innerHTML='';$('cn').append(C.noiva+' ');{const i=document.createElement('i');i.textContent='&';$('cn').append(i,' '+C.noivo)}
+$('cn').innerHTML='';$('cn').append(C.noiva+' ');{const i=document.createElement('i');i.textContent='e';$('cn').append(i,' '+C.noivo)}
 $('n1').textContent=C.noiva;$('n2').textContent=C.noivo;
 $('dnum').textContent=`${p(d.getDate())} · ${p(d.getMonth()+1)} · ${d.getFullYear()}`;$('cd2').textContent=$('dnum').textContent;
 $('dwk').textContent=d.toLocaleDateString('pt-BR',{weekday:'long'});
@@ -181,7 +236,8 @@ if(C.mensagem){$('msg').textContent='“'+C.mensagem+'”'}else{$('msg').remove(
 if(C.versiculo){$('vers').hidden=false;$('vt').textContent='“'+C.versiculo+'”';$('vr').textContent=C.referencia}
 $('loc').textContent=C.local;$('end').textContent=C.endereco;
 $('dfull').textContent=cap(d.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}));
-$('hr').textContent=C.hora;$('trj').textContent=C.traje;$('prz').textContent=C.prazo;
+$('hr').textContent=C.hora;$('trj').textContent=C.traje;$('trjo').innerHTML=(C.trajeObs||[]).map(()=>'<p class="tr-i"></p>').join('');[...$('trjo').children].forEach((p,i)=>p.textContent=C.trajeObs[i]);if(C.trajeEvitar){const d=document.createElement('div');d.className='tr-ev';d.innerHTML='<span class="sm">Evitar</span><span><i style="background:#fff"></i>Branco</span><span><i style="background:#f3cf3a;border-color:#c9a227"></i>Amarelo</span>';$('trjo').appendChild(d)}
+$('prz').textContent=C.prazo;
 $('map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(C.local+' '+C.endereco);
 $('wa').href='https://wa.me/'+C.whatsapp+'?text='+encodeURIComponent(`Olá! Confirmo minha presença no casamento de ${C.noiva} e ${C.noivo}.`);
 const tick=()=>{let s=Math.max(0,Math.floor((d-new Date())/1000));const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60],l=['dias','horas','min','seg'];$('cd').innerHTML=v.map((x,i)=>`<div><b>${p(x)}</b><span>${l[i]}</span></div>`).join('')};
@@ -200,7 +256,8 @@ const vol=()=>{const v=+mv.value;if(gn)gn.gain.value=v;else au.volume=v;if(v>0&&
 mb.onclick=()=>{au.paused?au.play().catch(()=>{}):au.pause()};au.onplay=au.onpause=ui;mv.oninput=vol}
 for(let i=0;i<14;i++){const e=document.createElement('div');e.className='sp';e.style.cssText=`left:${Math.random()*92}%;top:${Math.random()*92}%;--t:${3+Math.random()*3}s;--dl:${Math.random()*4}s`;e.innerHTML=`<svg viewBox="0 0 16 16">${star(8,8,7,'var(--ink)','var(--ac)')}</svg>`;$('hero').appendChild(e)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
-$('op').onclick=()=>{$('cur').classList.add('open');if(au){try{const A=window.AudioContext||window.webkitAudioContext,cx=new A(),sr=cx.createMediaElementSource(au);gn=cx.createGain();sr.connect(gn).connect(cx.destination);cx.resume()}catch(e){gn=null}gn?gn.gain.value=+$('mv').value:au.volume=+$('mv').value;au.play().catch(()=>{});$('mus').style.display='flex'};setTimeout(()=>{document.querySelectorAll('.rv,.ln,.gal img').forEach(x=>io.observe(x));$('cur').style.display='none'},2800)};
+{const r=$('dcl').cloneNode(true);r.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));$('dcr').append(...r.childNodes)}
+$('op').onclick=()=>{$('cur').classList.add('open');if(au){try{const A=window.AudioContext||window.webkitAudioContext,cx=new A(),sr=cx.createMediaElementSource(au);gn=cx.createGain();sr.connect(gn).connect(cx.destination);cx.resume()}catch(e){gn=null}gn?gn.gain.value=+$('mv').value:au.volume=+$('mv').value;au.play().catch(()=>{});$('mus').style.display='flex'};setTimeout(()=>{document.querySelectorAll('.rv,.ln,.gal img').forEach(x=>io.observe(x));$('cur').style.display='none'},2300)};
 </script><script>
 document.getElementById('wa').addEventListener('click',e=>{e.preventDefault();let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.style.cssText="position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2147483002;background:#141414;color:#fff;font:500 13px Montserrat,sans-serif;padding:12px 18px;border-radius:14px;max-width:86vw;text-align:center";document.body.appendChild(t)}t.textContent='WhatsApp pendente: o botão passa a funcionar quando o número for liberado.';t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',3800)});
 </script>
